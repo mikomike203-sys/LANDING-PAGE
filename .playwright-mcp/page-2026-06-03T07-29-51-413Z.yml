@@ -1,0 +1,345 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - banner [ref=e5]:
+        - generic [ref=e6]:
+          - generic [ref=e9]:
+            - heading "Track every dollar, grow every investment." [level=1] [ref=e11]
+            - paragraph [ref=e13]: Smarter tools designed to help you grow your wealth and take control of your financial future.
+          - generic [ref=e20]:
+            - paragraph [ref=e39]: 40K+ users worldwide
+            - generic [ref=e40]:
+              - link "Download App" [ref=e43] [cursor=pointer]:
+                - /url: https://framer.link/yBGPRYq
+                - paragraph [ref=e45]: Download App
+              - link "Contact Sales" [ref=e48] [cursor=pointer]:
+                - /url: ./pages/contact.html
+                - paragraph [ref=e50]: Contact Sales
+      - list [ref=e58]:
+        - listitem [ref=e59]
+        - listitem [ref=e62]
+        - listitem [ref=e65]
+        - listitem [ref=e68]
+        - listitem [ref=e71]
+        - listitem [ref=e74]
+        - listitem [ref=e77]
+        - listitem [ref=e80]
+        - listitem [ref=e83]
+        - listitem [ref=e86]
+      - generic [ref=e90]:
+        - generic [ref=e93]:
+          - paragraph [ref=e97]: Features
+          - heading "Streamline finances with smart features." [level=2] [ref=e101]
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - generic [ref=e107]:
+              - heading "Real-Time Analytics" [level=4] [ref=e109]
+              - paragraph [ref=e111]: Monitor your finances live with clear, intuitive dashboards.
+            - generic [ref=e117]:
+              - heading "Automated Reports" [level=4] [ref=e119]
+              - paragraph [ref=e121]: Generate summaries instantly—no manual work needed.
+            - generic [ref=e127]:
+              - heading "Smart Budgeting" [level=4] [ref=e129]
+              - paragraph [ref=e131]: Plan and adjust with AI-powered budget suggestions.
+          - generic [ref=e134]:
+            - generic [ref=e138]:
+              - heading "Secure Syncing" [level=4] [ref=e140]
+              - paragraph [ref=e142]: Link accounts safely with real-time data syncing.
+            - generic [ref=e148]:
+              - heading "Growth Score" [level=4] [ref=e150]
+              - paragraph [ref=e152]: View key metrics and trends at a glance.
+      - generic [ref=e159]:
+        - paragraph [ref=e163]: Integrations
+        - heading "Works with the tools you already use." [level=2] [ref=e167]
+      - generic [ref=e226]:
+        - generic [ref=e229]:
+          - paragraph [ref=e233]: How it works
+          - heading "From setup to insight—just three simple steps." [level=2] [ref=e237]
+        - generic [ref=e238]:
+          - generic [ref=e241]:
+            - paragraph [ref=e244]: "01"
+            - generic [ref=e249]:
+              - heading "Connect Accounts" [level=4] [ref=e251]
+              - paragraph [ref=e253]: Securely link your bank and business tools in minutes.
+          - generic [ref=e258]:
+            - paragraph [ref=e261]: "02"
+            - generic [ref=e266]:
+              - heading "Track in Real-Time" [level=4] [ref=e268]
+              - paragraph [ref=e270]: View all your financial data live on one clean dashboard.
+          - generic [ref=e275]:
+            - paragraph [ref=e278]: "03"
+            - generic [ref=e283]:
+              - heading "Grow Smarter, Faster" [level=4] [ref=e285]
+              - paragraph [ref=e287]: Use insights and reports to guide better business decisions.
+      - generic [ref=e291]:
+        - generic [ref=e294]:
+          - paragraph [ref=e298]: Pricing
+          - heading "Simple plans, clear value." [level=2] [ref=e302]
+        - generic [ref=e303]:
+          - generic [ref=e308]:
+            - generic [ref=e309]:
+              - generic [ref=e310]:
+                - heading "Starter" [level=4] [ref=e315]
+                - generic [ref=e316]:
+                  - heading "$0" [level=2] [ref=e318]
+                  - paragraph [ref=e320]: / mo
+                - paragraph [ref=e322]: Perfect for solo founders and early-stage projects.
+              - link "Get Started" [ref=e324] [cursor=pointer]:
+                - /url: https://framer.link/yBGPRYq
+                - paragraph [ref=e326]: Get Started
+            - generic [ref=e329]:
+              - generic [ref=e331]:
+                - img [ref=e335]
+                - paragraph [ref=e339]: 1 connected account
+              - generic [ref=e341]:
+                - img [ref=e345]
+                - paragraph [ref=e349]: Real-time dashboard access
+              - generic [ref=e351]:
+                - img [ref=e355]
+                - paragraph [ref=e359]: Basic reporting
+              - generic [ref=e361]:
+                - img [ref=e365]
+                - paragraph [ref=e369]: Email support
+              - generic [ref=e371]:
+                - img [ref=e375]
+                - paragraph [ref=e379]: Up to 2 team members
+          - generic [ref=e383]:
+            - paragraph [ref=e385]: Best Deal
+            - generic [ref=e386]:
+              - generic [ref=e387]:
+                - generic [ref=e388]:
+                  - heading "Growth" [level=4] [ref=e393]
+                  - generic [ref=e394]:
+                    - heading "$25" [level=2] [ref=e396]
+                    - paragraph [ref=e398]: / mo
+                  - paragraph [ref=e400]: Ideal for growing teams who need deeper insights.
+                - link "Get Started" [ref=e402] [cursor=pointer]:
+                  - /url: https://framer.link/yBGPRYq
+                  - paragraph [ref=e404]: Get Started
+              - generic [ref=e407]:
+                - generic [ref=e409]:
+                  - img [ref=e413]
+                  - paragraph [ref=e417]: Up to 5 connected accounts
+                - generic [ref=e419]:
+                  - img [ref=e423]
+                  - paragraph [ref=e427]: Advanced analytics
+                - generic [ref=e429]:
+                  - img [ref=e433]
+                  - paragraph [ref=e437]: Automated reports
+                - generic [ref=e439]:
+                  - img [ref=e443]
+                  - paragraph [ref=e447]: Priority email support
+                - generic [ref=e449]:
+                  - img [ref=e453]
+                  - paragraph [ref=e457]: Up to 10 team members
+          - generic [ref=e462]:
+            - generic [ref=e463]:
+              - generic [ref=e464]:
+                - heading "Scale" [level=4] [ref=e469]
+                - generic [ref=e470]:
+                  - heading "$75" [level=2] [ref=e472]
+                  - paragraph [ref=e474]: / mo
+                - paragraph [ref=e476]: For established teams ready to maximize performance.
+              - link "Contact Us" [ref=e478] [cursor=pointer]:
+                - /url: ./pages/..html
+                - paragraph [ref=e480]: Contact Us
+            - generic [ref=e483]:
+              - generic [ref=e485]:
+                - img [ref=e489]
+                - paragraph [ref=e493]: Unlimited connected accounts
+              - generic [ref=e495]:
+                - img [ref=e499]
+                - paragraph [ref=e503]: Custom dashboards
+              - generic [ref=e505]:
+                - img [ref=e509]
+                - paragraph [ref=e513]: Exportable reports
+              - generic [ref=e515]:
+                - img [ref=e519]
+                - paragraph [ref=e523]: Dedicated support
+              - generic [ref=e525]:
+                - img [ref=e529]
+                - paragraph [ref=e533]: Unlimited team members
+      - generic [ref=e535]:
+        - generic [ref=e536]:
+          - generic [ref=e537]:
+            - heading "Real results from real users." [level=2] [ref=e544]
+            - paragraph [ref=e546]: App founders and finance teams trust Lunera to keep their money organized and their decisions clear.
+          - link "Leave a review" [ref=e549] [cursor=pointer]:
+            - /url: https://senja.io/
+            - paragraph [ref=e551]: Leave a review
+        - generic [ref=e555]:
+          - list [ref=e556]:
+            - listitem "1 of 4" [ref=e557]:
+              - generic [ref=e560]:
+                - generic [ref=e565]:
+                  - paragraph [ref=e567]: Sarah Chen
+                  - paragraph [ref=e569]: Co-founder, Stackly
+                - generic [ref=e570]:
+                  - heading "Finally know where money goes!" [level=6] [ref=e572]
+                  - paragraph [ref=e574]: Before Lunera, I had no real visibility into our burn rate. Now I check it every morning and make faster decisions because of it.
+            - listitem "2 of 4" [ref=e581]:
+              - generic [ref=e584]:
+                - generic [ref=e589]:
+                  - paragraph [ref=e591]: Marcus Reid
+                  - paragraph [ref=e593]: CEO, Folio Labs
+                - generic [ref=e594]:
+                  - heading "Replaced three tools at once." [level=6] [ref=e596]
+                  - paragraph [ref=e598]: We were using separate apps for expenses, cards, and reporting. Lunera brought everything into one view and cut our finance admin time in half.
+            - listitem [ref=e605]:
+              - generic [ref=e608]:
+                - generic [ref=e613]:
+                  - paragraph [ref=e615]: Priya Nair
+                  - paragraph [ref=e617]: Founder, Calla Studio
+                - generic [ref=e618]:
+                  - heading [level=6] [ref=e620]: Spending habits changed instantly.
+                  - paragraph [ref=e622]: Seeing my categories broken down visually made me realize where I was overspending. I cut unnecessary subscriptions within the first week.
+            - listitem [ref=e629]:
+              - generic [ref=e632]:
+                - generic [ref=e637]:
+                  - paragraph [ref=e639]: Daniel Osei
+                  - paragraph [ref=e641]: Manager, Novu Health
+                - generic [ref=e642]:
+                  - heading [level=6] [ref=e644]: Clean interface, zero learning curve.
+                  - paragraph [ref=e646]: I've tried a lot of finance tools and most feel overwhelming. Lunera is the first one my whole team actually enjoys using.
+          - group "Carousel pagination controls":
+            - generic [ref=e653]:
+              - button "Scroll to page 1" [ref=e654] [cursor=pointer]
+              - button "Scroll to page 2" [ref=e656] [cursor=pointer]
+              - button "Scroll to page 3" [ref=e658] [cursor=pointer]
+              - button "Scroll to page 4" [ref=e660] [cursor=pointer]
+        - generic [ref=e662]:
+          - generic [ref=e665]:
+            - generic [ref=e666]:
+              - paragraph: 0K+
+              - paragraph [ref=e667]: 0K+
+            - paragraph [ref=e669]: Happy users
+          - generic [ref=e672]:
+            - generic [ref=e673]:
+              - paragraph: 10.0%
+              - paragraph [ref=e674]: 10.0%
+            - paragraph [ref=e676]: Uptime
+          - generic [ref=e679]:
+            - generic [ref=e680]:
+              - paragraph: 10M+
+              - paragraph [ref=e681]: 10M+
+            - paragraph [ref=e683]: Tracked
+      - generic [ref=e686]:
+        - generic [ref=e687]:
+          - generic [ref=e688]:
+            - generic [ref=e691]:
+              - paragraph [ref=e695]: FAQ
+              - heading "Questions you might have." [level=2] [ref=e699]
+            - paragraph [ref=e701]: Everything you need to know before getting started.
+          - link "Ask a question" [ref=e704] [cursor=pointer]:
+            - /url: ./pages/contact.html
+            - paragraph [ref=e706]: Ask a question
+        - generic [ref=e707]:
+          - paragraph [ref=e714] [cursor=pointer]: How does this platform help our team manage financial data better?
+          - paragraph [ref=e722] [cursor=pointer]: Can we connect our existing banks and financial tools easily?
+          - paragraph [ref=e730] [cursor=pointer]: Is our company’s financial data secure and protected here?
+          - paragraph [ref=e738] [cursor=pointer]: Do you support different access levels?
+          - paragraph [ref=e746] [cursor=pointer]: How long does it take to set everything up initially?
+      - generic [ref=e749]:
+        - generic [ref=e752]:
+          - paragraph [ref=e756]: Blog
+          - heading "Insights to spend smarter." [level=2] [ref=e760]
+        - generic [ref=e761]:
+          - link "Green Fern 5 Metrics every SaaS founder should track Learn which key performance indicators matter most when scaling your SaaS product with confidence." [ref=e762] [cursor=pointer]:
+            - /url: ./pages/5-metrics.html
+            - generic [ref=e763]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Green Fern"
+                  - generic:
+                    - generic:
+                      - heading "5 Metrics every SaaS founder should track" [level=5]
+                    - generic:
+                      - paragraph: Learn which key performance indicators matter most when scaling your SaaS product with confidence.
+          - link "Yellow Flower How we designed a simpler dashboard experience A behind-the-scenes look at how we built a dashboard that’s clear, fast, and user-focused." [ref=e764] [cursor=pointer]:
+            - /url: ./pages/simpler-dashboard-experience.html
+            - generic [ref=e765]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Yellow Flower"
+                  - generic:
+                    - generic:
+                      - heading "How we designed a simpler dashboard experience" [level=5]
+                    - generic:
+                      - paragraph: A behind-the-scenes look at how we built a dashboard that’s clear, fast, and user-focused.
+          - link "Orange Flower Why secure syncing matters more than ever Explore how our security-first approach keeps your financial data safe and your mind at ease." [ref=e766] [cursor=pointer]:
+            - /url: ./pages/styling-elements.html
+            - generic [ref=e767]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Orange Flower"
+                  - generic:
+                    - generic:
+                      - heading "Why secure syncing matters more than ever" [level=5]
+                    - generic:
+                      - paragraph: Explore how our security-first approach keeps your financial data safe and your mind at ease.
+        - link "Read More" [ref=e770] [cursor=pointer]:
+          - /url: ./pages/blog.html
+          - paragraph [ref=e772]: Read More
+    - contentinfo [ref=e775]:
+      - generic [ref=e777]:
+        - generic [ref=e778]:
+          - generic [ref=e779]:
+            - generic [ref=e780]:
+              - link [ref=e781] [cursor=pointer]:
+                - /url: ./pages/..html
+              - heading "Spend less. Save more. Stress less with Lunera." [level=4] [ref=e784]
+            - generic [ref=e785]:
+              - link [ref=e787] [cursor=pointer]:
+                - /url: https://x.com
+              - link [ref=e790] [cursor=pointer]:
+                - /url: https://linkedin.com
+              - link [ref=e793] [cursor=pointer]:
+                - /url: https://instagram.com
+          - generic [ref=e795]:
+            - generic [ref=e796]:
+              - paragraph [ref=e799]: Platform
+              - generic [ref=e800]:
+                - link "Features" [ref=e802] [cursor=pointer]:
+                  - /url: ./pages/..html
+                  - paragraph [ref=e804]: Features
+                - link "Pricing" [ref=e806] [cursor=pointer]:
+                  - /url: ./pages/..html
+                  - paragraph [ref=e808]: Pricing
+                - link "Integration" [ref=e810] [cursor=pointer]:
+                  - /url: ./pages/..html
+                  - paragraph [ref=e812]: Integration
+                - link "FAQ" [ref=e814] [cursor=pointer]:
+                  - /url: ./pages/..html
+                  - paragraph [ref=e816]: FAQ
+            - generic [ref=e817]:
+              - paragraph [ref=e820]: Resource
+              - generic [ref=e821]:
+                - link "Contact" [ref=e823] [cursor=pointer]:
+                  - /url: ./pages/contact.html
+                  - paragraph [ref=e825]: Contact
+                - link "Blog" [ref=e827] [cursor=pointer]:
+                  - /url: ./pages/blog.html
+                  - paragraph [ref=e829]: Blog
+                - link "Terms" [ref=e831] [cursor=pointer]:
+                  - /url: ./pages/privacy-policy.html
+                  - paragraph [ref=e833]: Terms
+        - paragraph [ref=e836]:
+          - link "Designed by Lunis. All rights reserved." [ref=e837] [cursor=pointer]:
+            - /url: https://lunisdesign.com
+    - navigation [ref=e840]:
+      - link [ref=e841] [cursor=pointer]:
+        - /url: ./pages/..html
+  - generic:
+    - link "Create a free website with Framer, the website builder loved by startups, designers and agencies.":
+      - /url: https://www.framer.com
+      - paragraph [ref=e846] [cursor=pointer]: Create a free website with Framer, the website builder loved by startups, designers and agencies.
+  - button
